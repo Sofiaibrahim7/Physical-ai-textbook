@@ -5,7 +5,7 @@
 const config = {
   title: 'Physical AI & Humanoid Robotics',
   tagline: 'An open-source textbook on convergence of robotics, artificial intelligence and embodied cognition',
-  favicon: 'img/logo.png',
+  favicon: '/img/logo.png',
 
   // Set the production url of your site here
   url: 'https://physical-ai-textbook-two-beta.vercel.app',
@@ -18,7 +18,7 @@ const config = {
   organizationName: 'sofia-ibrahims-projects', // Usually your GitHub org/user name.
   projectName: 'physical-ai-textbook', // Usually your repo name.
 
-  onBrokenLinks: 'warn', // Changed from 'throw' to 'warn'
+  onBrokenLinks: 'warn',
   markdown: {
     mermaid: true,
     mdx1Compat: {
@@ -27,7 +27,7 @@ const config = {
       headingIds: true,
     },
     hooks: {
-      onBrokenMarkdownLinks: 'warn',
+      onBrokenMarkdownImages: 'warn', // This handles broken image links
     },
   },
 
@@ -38,6 +38,7 @@ const config = {
     defaultLocale: 'en',
     locales: ['en'],
   },
+
 
   presets: [
     [
@@ -60,15 +61,16 @@ const config = {
   ],
 
   themeConfig:
+
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       // Replace with your project's social card
-      image: 'img/docusaurus-social-card.jpg',
+      image: '/img/docusaurus-social-card.jpg',
       navbar: {
         title: 'Physical AI & Humanoid Robotics',
         logo: {
           alt: 'Physical AI Logo',
-          src: 'img/logo.png',
+          src: '/img/logo.png',
         },
         items: [
           {
@@ -76,6 +78,16 @@ const config = {
             sidebarId: 'tutorialSidebar',
             position: 'left',
             label: 'Book',
+          },
+          {
+            to: '/auth/login',
+            label: 'Login',
+            position: 'right',
+          },
+          {
+            to: '/auth/signup',
+            label: 'Sign Up',
+            position: 'right',
           },
           {
             href: 'https://github.com/sofia-ibrahims-projects/physical-ai-textbook',

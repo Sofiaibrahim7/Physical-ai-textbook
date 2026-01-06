@@ -4,6 +4,7 @@ import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import HomepageFeatures from '@site/src/components/HomepageFeatures';
+import ChatbotWidget from '@site/src/components/ChatbotWidget';
 
 import styles from './index.module.css';
 
@@ -12,6 +13,14 @@ function HomepageHeader() {
   return (
     <header className={clsx('hero hero--primary', styles.heroBanner)}>
       <div className="container">
+        <div className="text--center">
+          <img
+            src="/img/physical-ai/textbook-cover.svg"
+            alt="Physical AI & Humanoid Robotics Cover"
+            className={styles.heroBannerImage}
+            style={{maxWidth: '300px', height: 'auto', marginBottom: '1rem'}}
+          />
+        </div>
         <h1 className="hero__title">{siteConfig.title}</h1>
         <p className="hero__subtitle">{siteConfig.tagline}</p>
         <div className="buttons">
@@ -37,6 +46,7 @@ export default function Home() {
       <main>
         <HomepageFeatures />
       </main>
+      <ChatbotWidget />
     </Layout>
   );
 }

@@ -3,6 +3,10 @@ title: Introduction to Physical AI
 sidebar_position: 1
 ---
 
+import UrduTranslationButton from '@site/src/components/UrduTranslationButton';
+
+<UrduTranslationButton />
+
 # Introduction to Physical AI
 
 ![Physical AI Concept](/img/physical-ai/embodied-intelligence.jpg)

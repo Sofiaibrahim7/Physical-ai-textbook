@@ -14,3 +14,4 @@ yarn.lock
 .local/
 config/
 server.js
+nul
